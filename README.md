@@ -61,7 +61,7 @@ The project generates a dashboard containing four visualizations:
 
 ### Sample Dashboard
 
-![Cache Simulation Dashboard](screenshots/cache_dashboard.png)
+![Cache Simulation Dashboard](screenshot/cache_dashboard.png)
 
 ## Technologies Used
 
